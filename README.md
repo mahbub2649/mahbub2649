@@ -35,8 +35,8 @@
 ### 🎓 Education
 🎓 **Master of Science in Computer Science (AI & Cybersecurity)**  
 📍 Åbo Akademi, Finland | 2022 – 2024  
-📝 Thesis: "AI-Driven Intrusion Detection Systems for Securing Cloud Environments"  
-🔗 [Read Thesis](https://urn.fi/URN:NBN:fi-fe2024092074069)  
+📝 Thesis: "Image Based Approach for Classification of Network Based Security Attacks"  
+🔗 [Read Thesis (Doria)](https://doria.fi/handle/10024/189929)  
 
 🎓 **Bachelor of Science in Computer Science**  
 📍 Daffodil International University, Bangladesh | 2013 – 2017  
